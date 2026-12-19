@@ -24,7 +24,6 @@ staruml-uaf/
 ├─ keymaps/        keyboard shortcuts (empty)
 ├─ toolbox/        toolbox groups (empty)
 ├─ preferences/    preferences schema (empty)
-├─ quickedits/     quick edits (empty)
 ├─ main.js         entry point
 └─ package.json    extension manifest
 ```
