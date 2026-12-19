@@ -1,0 +1,16 @@
+{
+  "menu": [
+    {
+      "id": "tools",
+      "submenu": [
+        {
+          "label": "UAF",
+          "id": "tools.uaf",
+          "submenu": [
+            { "label": "About UAF Extension", "id": "tools.uaf.about", "command": "uaf:about" }
+          ]
+        }
+      ]
+    }
+  ]
+}
