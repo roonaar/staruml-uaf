@@ -20,9 +20,14 @@ Check: **Tools > UAF > About UAF Extension** shows a message.
 
 ```
 staruml-uaf/
-├─ menus/        menu JSON (Tools > UAF)
-├─ main.js       entry point
-└─ package.json  extension manifest
+├─ menus/          menu JSON (Tools > UAF)
+├─ keymaps/        keyboard shortcuts (empty)
+├─ toolbox/        toolbox groups (empty)
+├─ preferences/    preferences schema (empty)
+├─ quickedits/     quick edits (empty)
+├─ metamodel.json  metamodel extensions (empty)
+├─ main.js         entry point
+└─ package.json    extension manifest
 ```
 
 ## License
