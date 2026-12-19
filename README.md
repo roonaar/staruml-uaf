@@ -25,7 +25,6 @@ staruml-uaf/
 ├─ toolbox/        toolbox groups (empty)
 ├─ preferences/    preferences schema (empty)
 ├─ quickedits/     quick edits (empty)
-├─ metamodel.json  metamodel extensions (empty)
 ├─ main.js         entry point
 └─ package.json    extension manifest
 ```
