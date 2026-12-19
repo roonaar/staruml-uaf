@@ -1,0 +1,12 @@
+{
+  "name": "roonaar.staruml-uaf",
+  "title": "UAF",
+  "description": "Unified Architecture Framework (UAF) profile for StarUML 8+: stereotypes, tags, toolbox and diagrams for the Strategic, Operational and Resources domains.",
+  "homepage": "https://github.com/roonaar/staruml-uaf",
+  "issues": "https://github.com/roonaar/staruml-uaf/issues",
+  "keywords": ["uaf", "architecture", "framework", "profile", "mbse"],
+  "version": "0.0.1",
+  "author": { "name": "Runar", "url": "https://github.com/roonaar" },
+  "license": "MIT",
+  "engines": { "staruml": ">=8.0.0" }
+}

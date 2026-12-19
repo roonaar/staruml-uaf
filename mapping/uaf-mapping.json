@@ -1,0 +1,12 @@
+{
+  "$comment": "Eneste kilde for UAF-begrep -> UML-realisering. Se mapping/README.md. Kjør `node tools/bygg.mjs` etter endring.",
+  "version": "0.0.1",
+  "profile": {
+    "name": "UAF",
+    "uafVersion": ""
+  },
+  "domains": [],
+  "elements": [],
+  "relationships": [],
+  "views": []
+}
